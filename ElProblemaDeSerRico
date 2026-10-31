@@ -1,0 +1,38 @@
+import java.util.*;
+
+public class ElProblemaDeSerRico {
+  public static void main (String[] args){
+    Scanner sc = new Scanner (System.in);
+    int inNumeroPruebas;
+    int inLitrosTotales = 0;
+
+    do{
+      System.out.print("Indica el numero de casos de prueba que vienen a continuacion: ");
+      inNumeroPruebas = sc.nextInt();
+    } while (inNumeroPruebas<0);
+
+
+    for (int inI = 0; inI < inNumeroPruebas; inI++){
+
+      System.out.println("Introduce el numero de compartimentos," +
+          " la capacidad del mayor y la diferencia de litros entre los adyacentes");
+
+      int inNumeroCompartimentos = sc.nextInt();
+
+      System.out.print("");
+
+      int inMayorCapacidad = sc.nextInt();
+
+      System.out.print("");
+
+      int inDiferenciaCapacidad = sc.nextInt();
+
+
+      for (int inJ = 0; inJ < inNumeroCompartimentos; inJ++){
+
+
+      }
+    }
+
+  }
+}
