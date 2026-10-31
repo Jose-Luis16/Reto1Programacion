@@ -29,9 +29,12 @@ public class ElProblemaDeSerRico {
 
 
       for (int inJ = 0; inJ < inNumeroCompartimentos; inJ++){
-
+        inLitrosTotales += inMayorCapacidad;
+        inMayorCapacidad -= inDiferenciaCapacidad;
 
       }
+      System.out.println(inLitrosTotales);
+      inLitrosTotales = 0;
     }
 
   }
