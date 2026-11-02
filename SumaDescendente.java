@@ -15,16 +15,16 @@ public class SumaDescendente {
       numero_suma = sc.nextInt();
     } while (numero_suma < 1 || numero_suma > 1000000000);
 
+    while (numero_descendente != numero_suma){
+      numero_descendente = numero_suma % divisor;
 
-    int numero = numero_suma % 10;
-
-    suma_total += numero;
+      suma_total += numero_descendente;
+      out.println();
+      divisor *=10;
+  }
 
     
-    out.println("La suma descendente de " + numero + " es: " + suma_total);
-
-
-
+    out.println("La suma descendente de " + suma_total);
 
   }
 }
