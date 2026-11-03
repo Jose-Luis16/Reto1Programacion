@@ -24,7 +24,7 @@ public class SumaDescendente {
   }
 
     
-    out.println("La suma descendente de " + suma_total);
+    out.println("La suma descendente de:"+ suma_total);
 
   }
 }
