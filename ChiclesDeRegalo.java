@@ -13,12 +13,13 @@ public class ChiclesDeRegalo {
     int inChiclesComprados;
 
     //salida
-    int inChcilesComidos = 0;
+    int inChcilesComidos ;
     int inEnvoltoriosSobran;
 
     //calculos
-    int inEnvoltoriosComidos = 0;
-    int inEnvoltoriosOferta = 0;
+    int inEnvoltoriosComidos;
+    int inEnvoltoriosOferta ;
+    int regalos;
 
     do {
       out.print("Introduce 3 valores separados por espacios," +
@@ -29,20 +30,29 @@ public class ChiclesDeRegalo {
       inChiclesOferta = sc.nextInt();
       inChiclesComprados = sc.nextInt();
 
-      if (inChiclesOferta < inEnvoltoriosMinimos) {
-        for (int inI = 1; inI <= inChiclesComprados; inI++) {
-          inEnvoltoriosComidos++;
-          inChcilesComidos++;
-          if (inEnvoltoriosComidos == inEnvoltoriosMinimos) {
-            inEnvoltoriosOferta++;
-            inEnvoltoriosComidos = 0;
-          }
+      if (inEnvoltoriosMinimos != 0 || inChiclesOferta != 0 || inChiclesComprados != 0) {
+
+        if (inChiclesOferta >= inEnvoltoriosMinimos){
+          out.println("RUINA");
+        }else
+        {
+          inChiclesComidos = inChiclesComprados;
+          inEnvoltoriosComidos = inChiclesComprados;
+
+          while (inEnvoltoriosComidos >= inEnvoltoriosMinimos){
+            regalos = inEnvoltoriosComidos/ inEnvoltoriosMinimos;
+
+            inChiclesComidos += regalos * inChiclesOferta;
+
+            inEnvoltoriosComidos = inEnvoltoriosComidos % inEnvoltoriosMinimos + regalos * inChiclesOferta;
+        }
+          
+          inEnvoltoriosSobran = inEnvoltoriosComidos;
+
+          out.println(inChiclesComidos + " " + inEnvoltoriosSobran);
           
         }
       }
-      else{
-        out.println("RUINA");
-      }
-    } while ( inEnvoltoriosMinimos ==0 && inChiclesOferta ==0 && inChiclesComprados ==0);
+    } while (inEnvoltoriosMinimos != 0 && inChiclesOferta != 0 && inChiclesComprados != 0);
   }
 }
