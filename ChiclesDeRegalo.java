@@ -7,23 +7,22 @@ public class ChiclesDeRegalo {
 
     Scanner sc = new Scanner (System.in);
 
-    //entrada
+    
     int inEnvoltoriosMinimos;
     int inChiclesOferta;
     int inChiclesComprados;
 
-    //salida
+    
     int inChcilesComidos ;
     int inEnvoltoriosSobran;
 
-    //calculos
+    
     int inEnvoltoriosComidos;
-    int inEnvoltoriosOferta ;
     int regalos;
 
     do {
-      out.print("Introduce 3 valores separados por espacios," +
-          "el primero el numero de envoltorios para recibir la oferta, " +
+      out.printf("Introduce 3 valores separados por espacios,%n" +
+          "el primero el numero de envoltorios para recibir la oferta,%n" +
           "el segundo cuantos chicles da la oferta y el tercero el numero de chicles que compramos inicalmente: ");
 
       inEnvoltoriosMinimos = sc.nextInt();
@@ -36,20 +35,20 @@ public class ChiclesDeRegalo {
           out.println("RUINA");
         }else
         {
-          inChiclesComidos = inChiclesComprados;
+          inChcilesComidos = inChiclesComprados;
           inEnvoltoriosComidos = inChiclesComprados;
 
           while (inEnvoltoriosComidos >= inEnvoltoriosMinimos){
             regalos = inEnvoltoriosComidos/ inEnvoltoriosMinimos;
 
-            inChiclesComidos += regalos * inChiclesOferta;
+            inChcilesComidos += regalos * inChiclesOferta;
 
             inEnvoltoriosComidos = inEnvoltoriosComidos % inEnvoltoriosMinimos + regalos * inChiclesOferta;
         }
           
           inEnvoltoriosSobran = inEnvoltoriosComidos;
 
-          out.println(inChiclesComidos + " " + inEnvoltoriosSobran);
+          out.println(inChcilesComidos + " " + inEnvoltoriosSobran);
           
         }
       }
