@@ -29,7 +29,7 @@ public class ChiclesDeRegalo {
       inChiclesOferta = sc.nextInt();
       inChiclesComprados = sc.nextInt();
 
-      if (inEnvoltoriosMinimos != 0 && inChiclesOferta != 0 && inChiclesComprados != 0) {
+      if (inEnvoltoriosMinimos != 0 || inChiclesOferta != 0 || inChiclesComprados != 0) {
 
         if (inChiclesOferta >= inEnvoltoriosMinimos){
           out.println("RUINA");
@@ -52,6 +52,6 @@ public class ChiclesDeRegalo {
           
         }
       }
-    } while (inEnvoltoriosMinimos != 0 && inChiclesOferta != 0 && inChiclesComprados != 0);
+    } while (inEnvoltoriosMinimos != 0 || inChiclesOferta != 0 || inChiclesComprados != 0);
   }
 }
