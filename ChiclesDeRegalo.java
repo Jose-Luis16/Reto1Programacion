@@ -29,7 +29,7 @@ public class ChiclesDeRegalo {
       inChiclesOferta = sc.nextInt();
       inChiclesComprados = sc.nextInt();
 
-      if (inEnvoltoriosMinimos != 0 || inChiclesOferta != 0 || inChiclesComprados != 0) {
+      if (inEnvoltoriosMinimos != 0 && inChiclesOferta != 0 && inChiclesComprados != 0) {
 
         if (inChiclesOferta >= inEnvoltoriosMinimos){
           out.println("RUINA");
@@ -43,7 +43,7 @@ public class ChiclesDeRegalo {
 
             inChcilesComidos += regalos * inChiclesOferta;
 
-            inEnvoltoriosComidos = inEnvoltoriosComidos % inEnvoltoriosMinimos + regalos * inChiclesOferta;
+            inEnvoltoriosComidos = (inEnvoltoriosComidos % inEnvoltoriosMinimos) + (regalos * inChiclesOferta);
         }
           
           inEnvoltoriosSobran = inEnvoltoriosComidos;
